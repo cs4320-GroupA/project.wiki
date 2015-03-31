@@ -1,7 +1,3 @@
-### Sprint 1  
-***
-
-
 **Kickoff Meeting**  
 Who: Michael Slaughter, Brendan Niebruegge, Peter Dirks, Robert Stovall, Jack Boening, James Landy  
 Where: EBW Computer Labs  
