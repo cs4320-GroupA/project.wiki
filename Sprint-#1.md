@@ -10,7 +10,7 @@ When: 3/31/2015 @ 7:00pm
 * Create skeleton pages for student application, student notification, applicant pool, instructor applicant preference, instructor courses, administrator course management, administrator applicant assignment, administrator account management.
 
 **Tasks & Assignments**
-* Create .sql file for 
+* Create .sql file for database
 * x  
 * x  
 * x  
