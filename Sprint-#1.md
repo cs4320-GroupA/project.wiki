@@ -14,6 +14,7 @@ When: 3/31/2015 @ 7:00pm
 * Create .sql file for database (Peter)
 * Create .sql file to seed the database tables with concrete data (i.e temporal modes, account types, etc.) (Brendan)
 * Create index.php page with registration & log in buttons (Michael)
+* Create registration form (Michael)
 * Create information.php page with general information about the application process for each account type (Robert)
 * Create nav.php with navbar for application (Robert)
 * Create application.php page with application form (James)
