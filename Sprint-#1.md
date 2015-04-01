@@ -4,15 +4,13 @@ Where: EBW Computer Labs
 When: 3/31/2015 @ 7:00pm  
   
 **Milestone Targets**  
-* x  
-* x  
-* x  
-* x  
-* x  
-* x   
+* Create & seed the MySQL database
+* User account registration & log in
+* Create application form 
+* Create skeleton pages for student application, student notification, applicant pool, instructor applicant preference, instructor courses, administrator course management, administrator applicant assignment, administrator account management.
 
 **Tasks & Assignments**
-* x  
+* Create .sql file for 
 * x  
 * x  
 * x  
