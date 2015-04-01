@@ -5,14 +5,15 @@ When: 3/31/2015 @ 7:00pm
   
 **Milestone Targets**  
 * Create & seed the MySQL database
-* User account registration & log in
+* Create consistent UI
+* Create user registration/log in page with necessary forms
 * Create application form 
-* Create skeleton pages for student application, student notification, applicant pool, instructor applicant preference, instructor courses, administrator course management, administrator applicant assignment, administrator account management.
+* Create skeleton pages for student, instructor, and admin
 
 **Tasks & Assignments**
 * Create .sql file for database
-* x  
-* x  
-* x  
-* x  
+* Create .sql file to seed the database tables
+* Create index.php page with registration & log in buttons
+* Create information.php page with general information about the application process
+* Create application.php page with 
 * x  
