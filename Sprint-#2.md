@@ -27,7 +27,7 @@ When:
 
 
 **Review Meeting**  
-Who: 
+Who:  
 Where:   
 When:  
 
