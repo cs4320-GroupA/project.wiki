@@ -56,7 +56,8 @@ When: 4/6/2015 @ 5:00pm
 * Create registration form  
 [Git Hash: 6ebaf0726cf997bc6b8123f498bb532bdbc65613](https://github.com/cs4320-GroupA/project/blob/6ebaf0726cf997bc6b8123f498bb532bdbc65613/php/application/views/welcome.php)
 
-* Create application.php page with application form
+* Create application.php page with application form  
+[Git Hash: c48a3af3bc9a4c59c33dd21c50fb134d93fdb462](https://github.com/cs4320-GroupA/project/commit/c48a3af3bc9a4c59c33dd21c50fb134d93fdb462)
 
 * Add registration functionality  
 
