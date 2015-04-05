@@ -44,6 +44,3 @@ When: 4/6/2015 @ 5:00pm
 * Create nav.php with navbar for application [Git Hash: 3028a5d96c9b3516af2274a1f1882267a96ea85f](https://github.com/cs4320-GroupA/project/commit/3028a5d96c9b3516af2274a1f1882267a96ea85f?diff=unified)
 
 
-***
-
-**Backlogged Tasks**
