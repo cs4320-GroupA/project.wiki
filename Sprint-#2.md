@@ -1,1 +1,42 @@
-Sprint #2
+**Kickoff Meeting**  
+Who:   
+Where:   
+When:   
+
+***
+
+  
+**Milestone Targets**  
+* 
+* 
+* 
+*  
+* 
+
+
+***
+
+**Tasks & Assignments**
+* 
+* 
+* 
+* 
+
+
+***
+
+
+**Review Meeting**  
+Who: 
+Where:   
+When:  
+
+
+***
+
+**Completed Tasks**
+
+
+***
+
+**Backlogged Tasks**
