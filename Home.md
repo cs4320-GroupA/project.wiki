@@ -9,9 +9,7 @@ registered professors, and predetermined Administrators can view and use the web
 Our application can be viewed at: [http://tasub-groupa.rhcloud.com/](http://tasub-groupa.rhcloud.com/)  
 
 
-***
-
-## The Team
+**The Team**
 
 * [Brendan Niebruegge](https://github.com/bgnqp4)
 * [James Landy](https://github.com/JamesL13)
