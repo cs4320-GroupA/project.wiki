@@ -19,7 +19,7 @@ When: 3/31/2015 @ 7:00pm
 **Tasks & Assignments**
 * Create .sql file for database (Peter)
 * Create .sql file to seed the database tables with concrete data (i.e temporal modes, account types, etc.) (Brendan)
-* Create index.php page with registration & log in buttons (Michael)
+* Create welcome.php page with registration & log in buttons (Michael)
 * Create registration form (Michael)
 * Create information.php page with general information about the application process for each account type (Robert)
 * Create nav.php with navbar for application (Robert)
@@ -50,14 +50,15 @@ When: 4/6/2015 @ 5:00pm
 
 * Create .sql file to seed the database tables with concrete data
 
-* Create index.php page with registration & log in buttons
+* Create welcome.php page with registration & log in buttons   
+[Git Hash: 6ebaf0726cf997bc6b8123f498bb532bdbc65613](https://github.com/cs4320-GroupA/project/blob/6ebaf0726cf997bc6b8123f498bb532bdbc65613/php/application/views/welcome.php)
 
-* Create registration form 
+* Create registration form  
+[Git Hash: 6ebaf0726cf997bc6b8123f498bb532bdbc65613](https://github.com/cs4320-GroupA/project/blob/6ebaf0726cf997bc6b8123f498bb532bdbc65613/php/application/views/welcome.php)
 
 * Create application.php page with application form
 
 * Add registration functionality  
 
 * Add log in functionality
-
 
