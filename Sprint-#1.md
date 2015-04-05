@@ -26,3 +26,15 @@ When: 3/31/2015 @ 7:00pm
 * Create application.php page with application form (James)
 * Add registration functionality (Jack)
 * Add log in functionality (Jack)
+
+
+***
+
+
+**Review Meeting**  
+Who: Michael Slaughter, Brendan Niebruegge, Peter Dirks, Robert Stovall, Jack Boening, James Landy  
+Where: EBW Computer Labs  
+When: 4/6/2015 @ 5:00pm  
+
+
+***
