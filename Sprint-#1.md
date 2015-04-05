@@ -2,6 +2,9 @@
 Who: Michael Slaughter, Brendan Niebruegge, Peter Dirks, Robert Stovall, Jack Boening, James Landy  
 Where: EBW Computer Labs  
 When: 3/31/2015 @ 7:00pm  
+
+***
+
   
 **Milestone Targets**  
 * Create & seed the MySQL database
@@ -9,6 +12,9 @@ When: 3/31/2015 @ 7:00pm
 * Create home page
 * Create application form 
 * Allow account registration & log in functionality
+
+
+***
 
 **Tasks & Assignments**
 * Create .sql file for database (Peter)
