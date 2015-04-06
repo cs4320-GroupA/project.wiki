@@ -32,7 +32,7 @@ When: 4/6/2015 @ 5:00pm
 * Connect application form controller and view (James)
 * Create separate session types (XP: *lead* Robert, *support* Jack)
 * Create consistent styling across application (Michael)
-* Add log in and registration functionality (Jack)
+* Add log in and registration functionality (XP: *lead* Jack, *support* Robert)
 
 ***
 
