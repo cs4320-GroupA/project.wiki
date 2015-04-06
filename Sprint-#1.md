@@ -47,6 +47,7 @@ When: 4/6/2015 @ 5:00pm
 [Git Hash: 3028a5d96c9b3516af2274a1f1882267a96ea85f](https://github.com/cs4320-GroupA/project/commit/3028a5d96c9b3516af2274a1f1882267a96ea85f?diff=unified)  
 
 * Create .sql file for database
+[Git Hash: 2bc21844d13f22855a50255f3cfbd1d59b44227d](https://github.com/cs4320-GroupA/project/commit/2bc21844d13f22855a50255f3cfbd1d59b44227d)
 
 * Create .sql file to seed the database tables with concrete data
 
