@@ -49,7 +49,8 @@ When: 4/6/2015 @ 5:00pm
 * Create .sql file for database  
 [Git Hash: 2bc21844d13f22855a50255f3cfbd1d59b44227d](https://github.com/cs4320-GroupA/project/commit/2bc21844d13f22855a50255f3cfbd1d59b44227d)
 
-* Create .sql file to seed the database tables with concrete data
+* Create .sql file to seed the database tables with concrete data  
+[Git Hash: 35f9b4e153d4b342e22ca5188e5398adfb1b4eca](https://github.com/cs4320-GroupA/project/commit/35f9b4e153d4b342e22ca5188e5398adfb1b4eca)
 
 * Create welcome.php page with registration & log in buttons   
 [Git Hash: 6ebaf0726cf997bc6b8123f498bb532bdbc65613](https://github.com/cs4320-GroupA/project/blob/6ebaf0726cf997bc6b8123f498bb532bdbc65613/php/application/views/welcome.php)
