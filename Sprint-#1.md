@@ -61,6 +61,8 @@ When: 4/6/2015 @ 5:00pm
 [Git Hash: c48a3af3bc9a4c59c33dd21c50fb134d93fdb462](https://github.com/cs4320-GroupA/project/commit/c48a3af3bc9a4c59c33dd21c50fb134d93fdb462)
 
 * Add registration functionality  
+[Git Hash: 1839a66cbc6af5ee6b974d8ecfb1441afda8481b](https://github.com/cs4320-GroupA/project/commit/1839a66cbc6af5ee6b974d8ecfb1441afda8481b)  
 
-* Add log in functionality
+* Add log in functionality  
+[Git Hash: 1839a66cbc6af5ee6b974d8ecfb1441afda8481b](https://github.com/cs4320-GroupA/project/commit/1839a66cbc6af5ee6b974d8ecfb1441afda8481b)  
 
