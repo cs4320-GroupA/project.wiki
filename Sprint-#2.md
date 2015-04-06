@@ -5,9 +5,9 @@
 
 
 **Kickoff Meeting**  
-Who:   
-Where:   
-When:   
+Who:   Michael Slaughter, Brendan Niebruegge, Jack Boening, James Landy, Peter Dirks, Robert Stovall
+Where:   EBW Computer Labs
+When:   4/6/2015 @ 5:00pm
 
 ***
 
