@@ -1,45 +1,42 @@
 **Backlogged Tasks**
 
 
-***
 
+***
 
 **Kickoff Meeting**  
-Who:   
-Where:   
-When:   
+Who: Michael Slaughter, Brendan Niebruegge, Peter Dirks, Robert Stovall, Jack Boening, James Landy  
+Where: EBW Computer Labs  
+When: ??/??/2015 @ ?:00pm  
 
 ***
 
-  
-**Milestone Targets**  
-* 
-* 
-* 
-*  
-* 
 
-
-***
-
-**Tasks & Assignments**
-* 
-* 
-* 
-* 
+**Milestone Targets with Drilled Down Tasks**  
+* Milestone
+  * Task
+    * Completed @ Git Hash
+* Milestone
+  * Task
+    * Completed @ Git Hash
+* Milestone
+  * Task
+    * Completed @ Git Hash
+* Milestone
+  * Task
+    * Completed @ Git Hash
+* Milestone
+  * Task
+    * Completed @ Git Hash
+* Milestone
+  * Task
+    * Completed @ Git Hash
 
 
 ***
 
 
 **Review Meeting**  
-Who:  
-Where:   
-When:  
-
-
-***
-
-**Completed Tasks**
-
-
+Who: Michael Slaughter, Brendan Niebruegge, Peter Dirks, Robert Stovall, Jack Boening, James Landy  
+Where: EBW Computer Labs  
+When: ??/??/2015 @ ?:00pm  
