@@ -19,4 +19,4 @@ git merge <dev branc>
 git push github master   
 git checkout *yourDevBranch*    
 git push github *yourDevBranch*     
-**(The web site should be running your changes by the now!!!)**
+**(The web site should be running your changes by now!!!)**
