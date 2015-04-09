@@ -4,7 +4,7 @@ git pull
 git checkout *yourDevBranch*   
 git pull origin master    
 <now both of you master branch and development branch is up to date>     
-**!!It's always good to stay current, pull often and frequent!!**     
+**!!It's always good to stay current, pull often and frequently!!**     
    
 **When you are ready to push**     
 git checkout *yourDevBranch*     
