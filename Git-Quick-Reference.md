@@ -9,11 +9,11 @@ git pull origin master
 **When you are ready to push**     
 git checkout *yourDevBranch*     
 git status (shows all files and status)     
-git add <all files you make changes to>    
+git add (all files you make changes to)    
 git commit    
 git checkout master    
 git pull     
-git merge <dev branc>     
+git merge (dev branch)     
 (There shouldn't really be a merge conflict as long as you dev station is always up to date)     
 (But if there is then fix them)    
 git push github master   
