@@ -24,7 +24,7 @@ When: 3/31/2015 @ 7:00pm
     * Completed @ [Git Hash: 16eccd6728ee88a5978b20bbcfbbd28b0f273de4](https://github.com/cs4320-GroupA/project/commit/16eccd6728ee88a5978b20bbcfbbd28b0f273de4)
 * Create application form functionality
   * Connect application form controller and view (James)
-    * Completed @ [Git Hash: ]()
+    * Completed @ [Git Hash: 7af6a3c6903dd35b20cb1e5b3af0e9adb8094ac4](https://github.com/cs4320-GroupA/project/commit/7af6a3c6903dd35b20cb1e5b3af0e9adb8094ac4)
 * Begin consistent styling across application
   * Style application.php (Michael)
     * Completed @ [Git Hash: 69fa6f59e40dd7114fdfd8a4e2a40a75369cd541](https://github.com/cs4320-GroupA/project/blob/69fa6f59e40dd7114fdfd8a4e2a40a75369cd541/php/application/views/application.php)
