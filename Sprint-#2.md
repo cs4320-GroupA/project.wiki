@@ -19,7 +19,7 @@ When: 3/31/2015 @ 7:00pm
   * Create form retrieval API (XP: *lead* Peter, *support* Brendan)
     * Completed @ [Git Hash: ]()
   * Create course creation API (XP: *lead* Brendan, *support* Peter)
-    * Completed @ [Git Hash: ]()
+    * Completed @ [Git Hash: 7f82d38bf9562bc53f82b699d84dfa48734f40da](https://github.com/cs4320-GroupA/project/commit/7f82d38bf9562bc53f82b699d84dfa48734f40da)
   * Create course retrieval API (XP: *lead* Jack, *support* Brendan)
     * Completed @ [Git Hash: ]()
 * Create application form functionality
