@@ -30,9 +30,8 @@ When: 3/31/2015 @ 7:00pm
     * Completed @ [Git Hash: 69fa6f59e40dd7114fdfd8a4e2a40a75369cd541](https://github.com/cs4320-GroupA/project/blob/69fa6f59e40dd7114fdfd8a4e2a40a75369cd541/php/application/views/application.php)
   * Touch up welcome.php forms including Firefox fix (Michael)
     * Completed @ [Git Hash: 3e341fa65f18f2c1b64866e329219c0a34f7cd03](https://github.com/cs4320-GroupA/project/commit/3e341fa65f18f2c1b64866e329219c0a34f7cd03)
-* Develop application responsiveness to account type
-  * Create separate session types (XP: *lead* Robert, *support* Jack)
-    * Completed @ [Git Hash: ]()
+  * Improve nav.php (Robert)
+    * Completed @ [Git Hash: 3c8f1be52ef8be2cc0db361393a5e0e2cb4b4a8b](https://github.com/cs4320-GroupA/project/commit/3c8f1be52ef8be2cc0db361393a5e0e2cb4b4a8b)
 * Allow account registration/log in functionality
   * Add log in/registration functionality (Brendan)
     * Completed @ [Git Hash: c27913c12ed65c8a725d26005bea580ad616ab69](https://github.com/cs4320-GroupA/project/commit/c27913c12ed65c8a725d26005bea580ad616ab69)
