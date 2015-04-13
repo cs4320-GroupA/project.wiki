@@ -15,9 +15,9 @@ When: 3/31/2015 @ 7:00pm
 **Milestone Targets with Drilled Down Tasks**  
 * Start API
   * Create form submission API (XP: *lead* Peter, *support* Brendan)
-    * Completed @ [Git Hash: ]()
+    * Completed @ [Git Hash: 5ecc06a9a6b7b74ceff6ae62caafec8c3d9493db](https://github.com/cs4320-GroupA/project/commit/5ecc06a9a6b7b74ceff6ae62caafec8c3d9493db)
   * Create form retrieval API (XP: *lead* Peter, *support* Brendan)
-    * Completed @ [Git Hash: ]()
+    * Completed @ [Git Hash: 5ecc06a9a6b7b74ceff6ae62caafec8c3d9493db](https://github.com/cs4320-GroupA/project/commit/5ecc06a9a6b7b74ceff6ae62caafec8c3d9493db)
   * Create course creation API (XP: *lead* Brendan, *support* Peter)
     * Completed @ [Git Hash: 7f82d38bf9562bc53f82b699d84dfa48734f40da](https://github.com/cs4320-GroupA/project/commit/7f82d38bf9562bc53f82b699d84dfa48734f40da)
   * Create course retrieval API (XP: *lead* Jack, *support* Brendan)
