@@ -17,7 +17,7 @@ When: 3/31/2015 @ 7:00pm
   * Create form submission API (XP: *lead* Peter, *support* Brendan)
   * Create form retrieval API (XP: *lead* Peter, *support* Brendan)
   * Create course creation API (XP: *lead* Brendan, *support* Peter)
-  * Create course retrieval API (XP: *lead* Brendan, *support* Peter)
+  * Create course retrieval API (XP: *lead* Jack, *support* Brendan)
 * Create application form functionality
   * Connect application form controller and view (James)
 * Begin consistent styling across application
