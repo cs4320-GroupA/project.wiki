@@ -27,8 +27,8 @@ When: 3/31/2015 @ 7:00pm
 * Develop application responsiveness to account type
   * Create separate session types (XP: *lead* Robert, *support* Jack)
 * Allow account registration & log in functionality
-  * Add registration functionality (Jack)
-  * Add log in functionality (Jack)  
+  * Add registration functionality (Brendan)
+  * Add log in functionality (Brendan)  
 
 
 ***
