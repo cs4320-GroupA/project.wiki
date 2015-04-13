@@ -18,34 +18,38 @@ When: 4/13/2015 @ 5:00pm
     * Completed @ Git Hash
   * Make application more flexible (Jack)
     * Completed @ Git Hash
-* Create applicant pool functionality
-  * Create applicant pool controller
+* Create applicant pool functionality 
+  * Create applicant pool controller (Peter)
     * Completed @ Git Hash
-  * Create applicant pool view
+  * Create applicant pool view (Jack)
     * Completed @ Git Hash
 * Add instructor course functionality
-  * Instructor course modification functionality
+  * Instructor course modification functionality (James)
+    * Completed @ Git Hash
+  * Instructor course view functionality (James)
     * Completed @ Git Hash
 * Add admin functionality
-  * Add admin portion of infopage.php
+  * Add admin portion of infopage.php (Michael)
     * Completed @ Git Hash
-  * Update nav.php for admin
+  * Add admin course creation controller (Robert)
     * Completed @ Git Hash
-  * Add admin course creation
-    * Completed @ Git Hash
-  * Add admin account creation
+  * Add admin account creation controller (Robert)
     * Completed @ Git Hash
 * Add instructor applicant preference
-  * Add preferences by course
+  * Add preferences by course controller (Peter)
     * Completed @ Git Hash
 * Create views
   * Create instructor add course view
-    * Completed @ Git Hash
+    * Completed @ Git Hash (Michael)
   * Create instructor view applicant pool view
-    * Completed @ Git Hash
+    * Completed @ Git Hash (Michael)
   * Create instructor view own courses view
-    * Completed @ Git Hash
+    * Completed @ Git Hash (Michael)
 * Styling
+  * Update nav.php (Robert)
+    * Completed @ Git Hash
+  * Continue adding consistent styling across application (XP: *Lead*: Michael, *Support*: Robert)
+    * Completed @ Git Hash
 
 
 
