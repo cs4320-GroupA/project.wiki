@@ -33,11 +33,10 @@ When: 3/31/2015 @ 7:00pm
 * Develop application responsiveness to account type
   * Create separate session types (XP: *lead* Robert, *support* Jack)
     * Completed @ [Git Hash: ]()
-* Allow account registration & log in functionality
-  * Add registration functionality (Brendan)
-    * Completed @ [Git Hash: ]()
-  * Add log in functionality (Brendan)  
-    * Completed @ [Git Hash: ]()
+* Allow account registration/log in functionality
+  * Add log in/registration functionality (Brendan)
+    * Completed @ [Git Hash: c27913c12ed65c8a725d26005bea580ad616ab69](https://github.com/cs4320-GroupA/project/commit/c27913c12ed65c8a725d26005bea580ad616ab69)
+
 
 
 ***
