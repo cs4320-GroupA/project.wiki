@@ -22,7 +22,6 @@ When: 3/31/2015 @ 7:00pm
   * Connect application form controller and view (James)
 * Begin consistent styling across application
   * Style application.php (Michael)
-  * Style infopage.php (Michael)
   * Touch up welcome.php forms including Firefox fix (Michael)
 * Develop application responsiveness to account type
   * Create separate session types (XP: *lead* Robert, *support* Jack)
