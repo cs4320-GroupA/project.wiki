@@ -16,7 +16,7 @@ git pull
 git merge *yourDevBranch*     
 (There shouldn't really be a merge conflict as long as you dev station is always up to date)     
 (But if there is then fix them)    
-git push
+git push   
 git push github master   
 git checkout *yourDevBranch*    
 git push github *yourDevBranch*     
