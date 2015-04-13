@@ -15,11 +15,16 @@ When: 3/31/2015 @ 7:00pm
 **Milestone Targets with Drilled Down Tasks**  
 * Start API
   * Create form submission API (XP: *lead* Peter, *support* Brendan)
+    * Completed @ [Git Hash: ]()
   * Create form retrieval API (XP: *lead* Peter, *support* Brendan)
+    * Completed @ [Git Hash: ]()
   * Create course creation API (XP: *lead* Brendan, *support* Peter)
+    * Completed @ [Git Hash: ]()
   * Create course retrieval API (XP: *lead* Jack, *support* Brendan)
+    * Completed @ [Git Hash: ]()
 * Create application form functionality
   * Connect application form controller and view (James)
+    * Completed @ [Git Hash: ]()
 * Begin consistent styling across application
   * Style application.php (Michael)
     * Completed @ [Git Hash: 69fa6f59e40dd7114fdfd8a4e2a40a75369cd541](https://github.com/cs4320-GroupA/project/blob/69fa6f59e40dd7114fdfd8a4e2a40a75369cd541/php/application/views/application.php)
@@ -27,9 +32,12 @@ When: 3/31/2015 @ 7:00pm
     * Completed @ [Git Hash: 3e341fa65f18f2c1b64866e329219c0a34f7cd03](https://github.com/cs4320-GroupA/project/commit/3e341fa65f18f2c1b64866e329219c0a34f7cd03)
 * Develop application responsiveness to account type
   * Create separate session types (XP: *lead* Robert, *support* Jack)
+    * Completed @ [Git Hash: ]()
 * Allow account registration & log in functionality
   * Add registration functionality (Brendan)
+    * Completed @ [Git Hash: ]()
   * Add log in functionality (Brendan)  
+    * Completed @ [Git Hash: ]()
 
 
 ***
