@@ -48,7 +48,7 @@ When: 4/13/2015 @ 5:00pm
 * Styling
   * Update nav.php (Robert)
     * Completed @ Git Hash
-  * Continue adding consistent styling across application (XP: *Lead*: Michael, *Support*: Robert)
+  * Continue adding consistent styling across application (XP: *Lead* Michael, *Support* Robert)
     * Completed @ Git Hash
 
 
