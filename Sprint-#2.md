@@ -13,8 +13,6 @@ When: 3/31/2015 @ 7:00pm
 
 
 **Milestone Targets with Drilled Down Tasks**  
-* Create development sandboxes  
-  * Create development sandboxes (Brendan)
 * Start API
   * Create form submission API (XP: *lead* Peter, *support* Brendan)
   * Create form retrieval API (XP: *lead* Peter, *support* Brendan)
