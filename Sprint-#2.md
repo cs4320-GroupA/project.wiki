@@ -1,5 +1,5 @@
 **Backlogged Tasks**
-* Add log in and registration functionality (Jack)
+* Add log in and registration functionality (*Originally* Jack, *Currently* Brendan)
 
 
 ***
