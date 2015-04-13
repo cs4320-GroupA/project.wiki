@@ -13,7 +13,7 @@ git add (all files you make changes to)
 git commit    
 git checkout master    
 git pull     
-git merge (dev branch)     
+git merge *yourDevBranch*     
 (There shouldn't really be a merge conflict as long as you dev station is always up to date)     
 (But if there is then fix them)    
 git push
