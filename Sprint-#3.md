@@ -9,29 +9,44 @@ Who: Michael Slaughter, Brendan Niebruegge, Peter Dirks, Robert Stovall, Jack Bo
 Where: EBW Computer Labs  
 When: 4/13/2015 @ 5:00pm 
 
-JQuery add/remove more input for application inputs: Currently teaching, 
 ***
 
 
 **Milestone Targets with Drilled Down Tasks**  
-* Milestone
-  * Task
+* Complete applicant form submission 
+  * Make form controller (Brendan)
     * Completed @ Git Hash
-* Milestone
-  * Task
+  * Make application more flexible (Jack)
     * Completed @ Git Hash
-* Milestone
-  * Task
+* Create applicant pool functionality
+  * Create applicant pool controller
     * Completed @ Git Hash
-* Milestone
-  * Task
+  * Create applicant pool view
     * Completed @ Git Hash
-* Milestone
-  * Task
+* Add instructor course functionality
+  * Instructor course modification functionality
     * Completed @ Git Hash
-* Milestone
-  * Task
+* Add admin functionality
+  * Add admin portion of infopage.php
     * Completed @ Git Hash
+  * Update nav.php for admin
+    * Completed @ Git Hash
+  * Add admin course creation
+    * Completed @ Git Hash
+  * Add admin account creation
+    * Completed @ Git Hash
+* Add instructor applicant preference
+  * Add preferences by course
+    * Completed @ Git Hash
+* Create views
+  * Create instructor add course view
+    * Completed @ Git Hash
+  * Create instructor view applicant pool view
+    * Completed @ Git Hash
+  * Create instructor view own courses view
+    * Completed @ Git Hash
+* Styling
+
 
 
 ***
