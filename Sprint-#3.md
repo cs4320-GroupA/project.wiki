@@ -23,11 +23,6 @@ When: 4/13/2015 @ 5:00pm
     * Completed @ Git Hash
   * Create applicant pool view (Jack)
     * Completed @ Git Hash
-* Add instructor course functionality
-  * Instructor course modification functionality (James)
-    * Completed @ Git Hash
-  * Instructor course view functionality (James)
-    * Completed @ Git Hash
 * Add admin functionality
   * Add admin portion of infopage.php (Michael)
     * Completed @ Git Hash
@@ -35,16 +30,19 @@ When: 4/13/2015 @ 5:00pm
     * Completed @ Git Hash
   * Add admin account creation controller (Robert)
     * Completed @ Git Hash
-* Add instructor applicant preference
-  * Add preferences by course controller (Peter)
-    * Completed @ Git Hash
-* Create views & accompanying controllers
+* Add instructor functionality
   * Create instructor add course view & loading controller (Michael)
     * Completed @ Git Hash
   * Create instructor view applicant pool view & loading controller (Michael)
     * Completed @ Git Hash
   * Create instructor view own courses view & loading controller (Michael)
     * Completed @ Git Hash 
+  * Add preferences by course controller (Peter)
+    * Completed @ Git Hash
+  * Instructor course modification functionality (James)
+    * Completed @ Git Hash
+  * Instructor course view functionality (James)
+    * Completed @ Git Hash
 * Styling
   * Update nav.php (XP: *Lead* Robert, *Support* Michael)
     * Completed @ Git Hash
