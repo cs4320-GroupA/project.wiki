@@ -16,7 +16,7 @@ When: 4/13/2015 @ 5:00pm
 * Complete applicant form submission 
   * Make form controller (Brendan)
     * Completed @ Git Hash
-  * Make application more flexible (Jack)
+  * Add dynamic loading for desired courses, currently teaching, and previously taught (Jack)
     * Completed @ Git Hash
 * Create applicant pool functionality 
   * Create applicant pool controller (Peter)
