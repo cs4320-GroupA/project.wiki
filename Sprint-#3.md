@@ -31,11 +31,11 @@ When: 4/13/2015 @ 5:00pm
   * Add admin account creation controller (Robert)
     * Completed @ Git Hash
 * Add instructor functionality
-  * Create instructor add course view & loading controller (Michael)
+  * Create instructor add course view & loading controller skeletons (Michael)
     * Completed @ Git Hash
-  * Create instructor view applicant pool view & loading controller (Michael)
+  * Create instructor view applicant pool view & loading controller skeletons (Michael)
     * Completed @ Git Hash
-  * Create instructor view own courses view & loading controller (Michael)
+  * Create instructor view own courses view & loading controller skeletons (Michael)
     * Completed @ Git Hash 
   * Add preferences by course controller (Peter)
     * Completed @ Git Hash
