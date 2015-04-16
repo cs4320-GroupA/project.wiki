@@ -46,7 +46,7 @@ When: 4/13/2015 @ 5:00pm
   * Create instructor view own courses view & loading controller (Michael)
     * Completed @ Git Hash 
 * Styling
-  * Update nav.php (Robert)
+  * Update nav.php (XP: *Lead* Robert, *Support* Michael)
     * Completed @ Git Hash
   * Continue adding consistent styling across application (XP: *Lead* Michael, *Support* Robert)
     * Completed @ Git Hash
