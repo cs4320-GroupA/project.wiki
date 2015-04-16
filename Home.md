@@ -9,9 +9,9 @@ Our application can be viewed at: [http://tasub-groupa.rhcloud.com/](http://tasu
 
 **The Team**
 
-* [Brendan Niebruegge](https://github.com/bgnqp4)
-* [James Landy](https://github.com/JamesL13)
 * [Michael Slaughter](https://github.com/masyv6)
-* [Peter Dirks](https://github.com/PDirks)
+* [Brendan Niebruegge](https://github.com/bgnqp4)
 * [Robert Stovall](https://github.com/robertastic)
+* [Peter Dirks](https://github.com/PDirks)
+* [James Landy](https://github.com/JamesL13)
 * [Jack Boening](https://github.com/wjbz82)
