@@ -38,12 +38,12 @@ When: 4/13/2015 @ 5:00pm
 * Add instructor applicant preference
   * Add preferences by course controller (Peter)
     * Completed @ Git Hash
-* Create views
-  * Create instructor add course view
+* Create views & accompanying controllers
+  * Create instructor add course view & loading controller
     * Completed @ Git Hash (Michael)
-  * Create instructor view applicant pool view
+  * Create instructor view applicant pool view & loading controller
     * Completed @ Git Hash (Michael)
-  * Create instructor view own courses view
+  * Create instructor view own courses view & loading controller
     * Completed @ Git Hash (Michael)
 * Styling
   * Update nav.php (Robert)
