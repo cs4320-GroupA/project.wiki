@@ -33,7 +33,7 @@ When: 4/13/2015 @ 5:00pm
     * Completed @ Git Hash 
   * Add preferences by course controller (Peter)
     * Completed @ Git Hash
-  * Instructor course modification functionality (James)
+  * Instructor course selection functionality (James)
     * Completed @ Git Hash
   * Instructor course view functionality (James)
     * Completed @ Git Hash
