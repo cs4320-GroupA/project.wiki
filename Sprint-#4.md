@@ -15,6 +15,8 @@ When: ??/??/2015 @ ?:00pm
 * Clean up code from Sprint #3
   * Add dynamic loading for desired courses, currently teaching, and previously taught (Jack)
   * Fix instructor add course functionality (James)
+  * Clean up applicant pool JavaScript (Jack)
+  * Style applicant pool page (Michael)
 * Instructor commenting
   * Add ability for instructors to comment on applicants (Brendan)
 * Instructor preferencing
