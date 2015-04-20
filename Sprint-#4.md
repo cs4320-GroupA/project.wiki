@@ -1,6 +1,5 @@
 **Backlogged Tasks**
-
-
+* Add dynamic loading for desired courses, currently teaching, and previously taught (Jack)
 
 ***
 
