@@ -15,7 +15,7 @@ When: 4/13/2015 @ 5:00pm
   * Create applicant pool controller (Peter)
     * Completed @ Git Hash
   * Create applicant pool view (Jack)
-    * Completed @ Git Hash
+    * Completed @ [Git Hash: 94dd4f174916c1e457647ffa03dfa32b73251eff](https://github.com/cs4320-GroupA/project/commit/94dd4f174916c1e457647ffa03dfa32b73251eff)
 * Add admin functionality
   * Add admin portions of infopage.php (Michael)
     * Completed @ [Git Hash: 8de23514592a4d95661fd3519c223f3b4c1f95ed](https://github.com/cs4320-GroupA/project/commit/8de23514592a4d95661fd3519c223f3b4c1f95ed)
