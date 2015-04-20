@@ -42,9 +42,9 @@ When: 4/13/2015 @ 5:00pm
     * Completed @ Git Hash
 * Styling
   * Update nav.php (XP: *Lead* Robert, *Support* Michael)
-    * Completed @ Git Hash
+    * Completed @ [Git Hash: ce5a711f6424a40c106dcd47757c49c2976c0ed9](https://github.com/cs4320-GroupA/project/commit/ce5a711f6424a40c106dcd47757c49c2976c0ed9)
   * Continue adding consistent styling across application (XP: *Lead* Michael, *Support* Robert)
-    * Completed @ Git Hash
+    * Completed @ [Git Hash: d5ae7734656d7b0a221cab454ef22d9b4cd6ff43](https://github.com/cs4320-GroupA/project/commit/d5ae7734656d7b0a221cab454ef22d9b4cd6ff43)
 
 
 
