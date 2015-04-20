@@ -6,14 +6,14 @@
 **Kickoff Meeting**  
 Who: Michael Slaughter, Brendan Niebruegge, Peter Dirks, Robert Stovall, Jack Boening, James Landy  
 Where: EBW Computer Labs  
-When: 4/20/2015 @ ?:00pm  
+When: 4/20/2015 @ 5:00pm  
 
 ***
 
 
 **Milestone Targets with Drilled Down Tasks**  
 * Clean up code from Sprint #3
-  * Add dynamic loading for desired courses, currently teaching, and previously taught (Jack)
+  * Add dynamic loading for desired courses, currently teaching, and previously taught on application form(Jack)
   * Fix instructor add course functionality (James)
   * Clean up applicant pool JavaScript (Jack)
   * Style applicant pool page (Michael)
@@ -27,6 +27,8 @@ When: 4/20/2015 @ ?:00pm
 * Admin Functonality
   * Views for Account Creation & Assign Applicants (Michael)
   * Models & Controllers for Account Creation & Assign Applicants (Robert)
+* Update Styling
+  * Handle PHP messages more nicely (Michael)
 
 
 ***
@@ -35,4 +37,4 @@ When: 4/20/2015 @ ?:00pm
 **Review Meeting**  
 Who: Michael Slaughter, Brendan Niebruegge, Peter Dirks, Robert Stovall, Jack Boening, James Landy  
 Where: EBW Computer Labs  
-When: ??/??/2015 @ ?:00pm  
+When: 4/27/2015 @ ?:00pm  
