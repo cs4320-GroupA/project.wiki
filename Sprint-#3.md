@@ -34,7 +34,7 @@ When: 4/13/2015 @ 5:00pm
     * Completed @ [Git Hash: 7aab92b2e9149d8aa8c89483ea425bb583a4ced6](https://github.com/cs4320-GroupA/project/commit/7aab92b2e9149d8aa8c89483ea425bb583a4ced6)
     * Completed @ [Git Hash: 7f5b059c1bfe463edc67084babeaa3b387c169ed](https://github.com/cs4320-GroupA/project/commit/7f5b059c1bfe463edc67084babeaa3b387c169ed)
   * Add preferences by course controller (Peter)
-    * Completed @ Git Hash
+    * Completed @ [Git Hash: d4165558c8bf9acf5d19abacbe7c6a3d00f27c06](https://github.com/cs4320-GroupA/project/commit/d4165558c8bf9acf5d19abacbe7c6a3d00f27c06)
   * Instructor course selection functionality (James)
     * Completed @ [Git Hash: db73e3080f097e4941d85772b5b5a3bab2946ac3](https://github.com/cs4320-GroupA/project/commit/db73e3080f097e4941d85772b5b5a3bab2946ac3)
   * Instructor course view functionality (James)
