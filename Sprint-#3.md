@@ -8,7 +8,7 @@ When: 4/13/2015 @ 5:00pm
 
 **Milestone Targets with Drilled Down Tasks**  
 * Complete applicant form submission 
-  * Make form controller (Brendan)
+  * Make form controller and allow editing (Brendan)
     * Completed @ Git Hash
   * Add dynamic loading for desired courses, currently teaching, and previously taught (Jack)
     * Completed @ Git Hash
