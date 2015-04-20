@@ -8,8 +8,8 @@ When: 4/13/2015 @ 5:00pm
 
 **Milestone Targets with Drilled Down Tasks**  
 * Complete applicant form submission 
-  * Make form controller and allow editing (Brendan)
-    * Completed @ Git Hash
+  * Make form submission and allow editing (Brendan)
+    * Completed @ [Git Hash: f85801ef2b3eca98a6e432781adfef43562b8030](https://github.com/cs4320-GroupA/project/commit/f85801ef2b3eca98a6e432781adfef43562b8030)
   * Add dynamic loading for desired courses, currently teaching, and previously taught (Jack)
     * Completed @ Git Hash
 * Create applicant pool functionality 
