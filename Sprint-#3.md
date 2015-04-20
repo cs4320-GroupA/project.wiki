@@ -20,9 +20,9 @@ When: 4/13/2015 @ 5:00pm
   * Add admin portions of infopage.php (Michael)
     * Completed @ [Git Hash: 8de23514592a4d95661fd3519c223f3b4c1f95ed](https://github.com/cs4320-GroupA/project/commit/8de23514592a4d95661fd3519c223f3b4c1f95ed)
   * Add admin course creation controller (Robert)
-    * Completed @ Git Hash
+    * Completed @ [Git Hash: 33770ccff0c8da9403892630887aff90c21e4c4d](https://github.com/cs4320-GroupA/project/commit/33770ccff0c8da9403892630887aff90c21e4c4d)
   * Add admin account creation controller (Robert)
-    * Completed @ Git Hash
+    * Completed @ [Git Hash: b34e71a3b1868f13c47eeec379446fca679e3378](https://github.com/cs4320-GroupA/project/commit/b34e71a3b1868f13c47eeec379446fca679e3378)
 * Add instructor functionality
   * Create instructor add course view & loading controller skeletons (Michael)
     * Completed @ [Git Hash: 7aab92b2e9149d8aa8c89483ea425bb583a4ced6](https://github.com/cs4320-GroupA/project/commit/7aab92b2e9149d8aa8c89483ea425bb583a4ced6)
