@@ -37,9 +37,9 @@ When: 4/13/2015 @ 5:00pm
   * Add preferences by course controller (Peter)
     * Completed @ Git Hash
   * Instructor course selection functionality (James)
-    * Completed @ Git Hash
+    * Completed @ [Git Hash: db73e3080f097e4941d85772b5b5a3bab2946ac3](https://github.com/cs4320-GroupA/project/commit/db73e3080f097e4941d85772b5b5a3bab2946ac3)
   * Instructor course view functionality (James)
-    * Completed @ Git Hash
+    * Completed @ Git Hash [Git Hash: db73e3080f097e4941d85772b5b5a3bab2946ac3](https://github.com/cs4320-GroupA/project/commit/db73e3080f097e4941d85772b5b5a3bab2946ac3)
 * Styling
   * Update nav.php (XP: *Lead* Robert, *Support* Michael)
     * Completed @ [Git Hash: ce5a711f6424a40c106dcd47757c49c2976c0ed9](https://github.com/cs4320-GroupA/project/commit/ce5a711f6424a40c106dcd47757c49c2976c0ed9)
