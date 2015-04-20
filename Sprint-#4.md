@@ -17,14 +17,14 @@ When: ??/??/2015 @ ?:00pm
   * Fix instructor add course functionality (James)
 * Instructor commenting
   * Add ability for instructors to comment on applicants (Brendan)
-* Milestone
-  * Task
-* Milestone
-  * Task
-* Milestone
-  * Task
-* Milestone
-  * Task
+* Instructor preferencing
+  * Add instructor preferencing sidebar view (Michael)
+* Admin temporal mode changing
+  * Add ability to change the application timeline (Peter)
+  * View to allow admin to interact with temporal modes (Michael)
+* Admin Functonality
+  * Views for Account Creation & Assign Applicants (Michael)
+  * Models & Controllers for Account Creation & Assign Applicants (Robert)
 
 
 ***
