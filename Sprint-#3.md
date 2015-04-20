@@ -13,7 +13,7 @@ When: 4/13/2015 @ 5:00pm
   * Add dynamic loading for desired courses, currently teaching, and previously taught (Jack)
 * Create applicant pool functionality 
   * Create applicant pool controller (Peter)
-    * Completed @ Git Hash
+    * Completed @ [Git Hash: 989601eb14d2ef52a9273f02de401d285f3a6d93](https://github.com/cs4320-GroupA/project/commit/989601eb14d2ef52a9273f02de401d285f3a6d93)
   * Create applicant pool view (Jack)
     * Completed @ [Git Hash: 94dd4f174916c1e457647ffa03dfa32b73251eff](https://github.com/cs4320-GroupA/project/commit/94dd4f174916c1e457647ffa03dfa32b73251eff)
 * Add admin functionality
