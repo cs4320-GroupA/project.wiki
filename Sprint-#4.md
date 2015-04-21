@@ -29,6 +29,7 @@ When: 4/20/2015 @ 5:00pm
   * Models & Controllers for Account Creation & Assign Applicants (Robert)
 * Update Styling
   * Handle PHP messages more nicely (Michael)
+  * Finish infopage.php dynamically (Michael)
 
 
 ***
