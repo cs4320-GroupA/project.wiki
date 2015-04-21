@@ -24,7 +24,7 @@ When: 4/20/2015 @ 5:00pm
 * Admin temporal mode changing
   * Add ability to change the application timeline (Peter)
   * View to allow admin to interact with temporal modes (Michael)
-    * Completed @ [Git Hash: ]()
+    * Completed @ [Git Hash: 48ae7b79a9bc9cdda1b2808497b4dfd33943b8ec](https://github.com/cs4320-GroupA/project/commit/48ae7b79a9bc9cdda1b2808497b4dfd33943b8ec)
 * Admin Functonality
   * View for Admin Account Creation (Michael)
     * Completed @ [Git Hash: 230f62949a7029aec35469ed750fbefcea3036ca](https://github.com/cs4320-GroupA/project/commit/230f62949a7029aec35469ed750fbefcea3036ca)
