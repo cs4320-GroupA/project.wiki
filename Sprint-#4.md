@@ -1,5 +1,5 @@
 **Backlogged Tasks**
-* Add dynamic loading for desired courses, currently teaching, and previously taught (Jack)
+* Add dynamic loading for desired courses, currently teaching, and previously taught (*Previously* Jack, *Currently* Brendan)
 
 ***
 
@@ -13,7 +13,7 @@ When: 4/20/2015 @ 5:00pm
 
 **Milestone Targets with Drilled Down Tasks**  
 * Clean up code from Sprint #3
-  * Add dynamic loading for desired courses, currently teaching, and previously taught on application form(Jack)
+  * Add dynamic loading for desired courses, currently teaching, and previously taught on application form (Brendan)
   * Fix instructor add course functionality (James)
   * Clean up applicant pool JavaScript (Jack)
   * Style applicant pool page (Michael)
