@@ -33,7 +33,7 @@ When: 4/20/2015 @ 5:00pm
 * Update Styling
   * Handle PHP messages more nicely (Michael)
   * Finish infopage.php dynamically (Michael)
-    * Completed @ [Git Hash: ]()
+    * Completed @ [Git Hash: b4248b2ce3bb3d73549026a8d9483bdd0cd3e704](https://github.com/cs4320-GroupA/project/commit/b4248b2ce3bb3d73549026a8d9483bdd0cd3e704)
 
 
 ***
