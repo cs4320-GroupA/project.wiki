@@ -29,6 +29,7 @@ When: 4/20/2015 @ 5:00pm
   * View for Admin Account Creation (Michael)
     * Completed @ [Git Hash: 230f62949a7029aec35469ed750fbefcea3036ca](https://github.com/cs4320-GroupA/project/commit/230f62949a7029aec35469ed750fbefcea3036ca)
   * View for Assign Applicants (Michael)
+    * Completed @ [Git Hash: 8185c2ab755fccd6022f94d1564e75f01006c8ba](https://github.com/cs4320-GroupA/project/commit/8185c2ab755fccd6022f94d1564e75f01006c8ba)
   * Models & Controllers for Account Creation & Assign Applicants (Robert)
 * Update Styling
   * Handle PHP messages more nicely (Michael)
