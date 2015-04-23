@@ -35,7 +35,7 @@ When: 4/20/2015 @ 5:00pm
   * Finish infopage.php dynamically (Michael)
     * Completed @ [Git Hash: b4248b2ce3bb3d73549026a8d9483bdd0cd3e704](https://github.com/cs4320-GroupA/project/commit/b4248b2ce3bb3d73549026a8d9483bdd0cd3e704)
   * Style comments section of application (Michael)
-    * Completed @ [Git Hash: ]()
+    * Completed @ [Git Hash: bd8dfcc0f2bf83be943eef4783b03f79ed3d6c76](https://github.com/cs4320-GroupA/project/commit/bd8dfcc0f2bf83be943eef4783b03f79ed3d6c76)
 
 ***
 
