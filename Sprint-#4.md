@@ -16,7 +16,6 @@ When: 4/20/2015 @ 5:00pm
   * Add dynamic loading for desired courses, currently teaching, and previously taught on application form (Brendan)
   * Fix instructor add course functionality (James)
   * Clean up applicant pool JavaScript (Jack)
-  * Style applicant pool page (Michael)
 * Instructor commenting
   * Add ability for instructors to comment on applicants (Brendan)
 * Instructor preferencing
