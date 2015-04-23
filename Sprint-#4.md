@@ -18,8 +18,6 @@ When: 4/20/2015 @ 5:00pm
   * Clean up applicant pool JavaScript (Jack)
 * Instructor commenting
   * Add ability for instructors to comment on applicants (Brendan)
-* Instructor preferencing
-  * Add instructor preferencing sidebar view (Michael)
 * Admin temporal mode changing
   * Add ability to change the application timeline (Peter)
   * View to allow admin to interact with temporal modes (Michael)
