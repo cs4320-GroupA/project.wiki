@@ -42,6 +42,6 @@ When: 4/20/2015 @ 5:00pm
 
 
 **Review Meeting**  
-Who: Michael Slaughter, Brendan Niebruegge, Peter Dirks, Robert Stovall, Jack Boening, James Landy  
+Who: Michael Slaughter, Brendan Niebruegge, Peter Dirks, Robert Stovall, James Landy  
 Where: EBW Computer Labs  
-When: 4/27/2015 @ ?:00pm  
+When: 4/27/2015 @ 7:00pm  
