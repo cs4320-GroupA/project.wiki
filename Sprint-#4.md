@@ -30,6 +30,7 @@ When: 4/20/2015 @ 5:00pm
   * View for Assign Applicants (Michael)
     * Completed @ [Git Hash: 8185c2ab755fccd6022f94d1564e75f01006c8ba](https://github.com/cs4320-GroupA/project/commit/8185c2ab755fccd6022f94d1564e75f01006c8ba)
   * Models & Controllers for Account Creation (Robert)
+    * Completed @ [Git Hash: a1993ba18e61e01a6fa9771a475f6dce7347303f](https://github.com/cs4320-GroupA/project/commit/a1993ba18e61e01a6fa9771a475f6dce7347303f)
   * Model & Controller for Assign Applicants (Jack)
 * Update Styling
   * Finish infopage.php dynamically (Michael)
