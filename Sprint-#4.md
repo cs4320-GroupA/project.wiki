@@ -1,4 +1,4 @@
-**Backlogged Tasks**
+**Backlogged Tasks from Sprint #3**
 * Add dynamic loading for desired courses, currently teaching, and previously taught (*Previously* Jack, *Currently* Brendan)
 
 ***
@@ -45,3 +45,9 @@ When: 4/20/2015 @ 5:00pm
 Who: Michael Slaughter, Brendan Niebruegge, Peter Dirks, Robert Stovall, James Landy  
 Where: EBW Computer Labs  
 When: 4/27/2015 @ 7:00pm  
+
+
+***
+
+**Backlogged Tasks from Sprint #4**
+* Model & Controller for Assign Applicants (*Previously* Jack, *Currently* Brendan)
