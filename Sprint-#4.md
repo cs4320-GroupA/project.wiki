@@ -14,6 +14,7 @@ When: 4/20/2015 @ 5:00pm
 **Milestone Targets with Drilled Down Tasks**  
 * Clean up code from Sprint #3
   * Add dynamic loading for desired courses, currently teaching, and previously taught on application form (Brendan)
+    * Completed @ [Git Hash: 406de68579c61ead4c23179d66e4b0d4fab2676b](https://github.com/cs4320-GroupA/project/commit/406de68579c61ead4c23179d66e4b0d4fab2676b)
   * Fix instructor add course functionality (James)
 * Instructor commenting
   * Add ability for instructors to comment on applicants (Brendan)
