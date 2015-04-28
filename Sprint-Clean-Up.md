@@ -6,7 +6,7 @@ What's Left
 ***
 
 * Preferences
-  * 
+  * link from instructorViewCourses
 * Notification Process
   *  Update nav.php to badge for notification
   *  Notification view
