@@ -13,6 +13,7 @@ What's Left
   *  Notification table for applicants
 * Finish up styling
   *  Add images
+  *  Instructor view courses
 * Update Readme.md
 * TEST TEST TEST the web app
 * User documentation 
