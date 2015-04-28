@@ -11,6 +11,7 @@ What's Left
   *  Notification view
   *  Notification table for applicants
   *  
-  *  
 * Update Readme.md
 * TEST TEST TEST the web app
+* User documentation 
+* Class presentation
