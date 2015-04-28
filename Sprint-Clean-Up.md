@@ -10,6 +10,7 @@ What's Left
   *  Update nav.php to badge for notification
   *  Notification view
   *  Notification table for applicants
+* Finish up styling
 * Update Readme.md
 * TEST TEST TEST the web app
 * User documentation 
