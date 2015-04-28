@@ -7,9 +7,9 @@ What's Left
 
 
 * Notification Process
+  *  Update nav.php to badge for notification
+  *  Notification view
+  *  Notification table for applicants
   *  
   *  
-  *  
-  *  
-
 * Update Readme.md
