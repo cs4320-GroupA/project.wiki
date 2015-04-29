@@ -14,11 +14,9 @@ What's Left
 * Finish up styling
   * Add images
   * Instructor view courses
-  * Add modal footer
-  * Add glyphicons to application JavaScript
+  * Add glyphicons to application.php JavaScript (add/remove rows)
   * Fix navbar collapse
   * Fix session variables in infopage.php jumbotron
-  * Correct register modal on welcome.php
   * Check Firefox font support
 * Update Readme.md
 * TEST TEST TEST the web app
