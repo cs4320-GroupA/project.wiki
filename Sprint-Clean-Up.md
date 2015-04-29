@@ -24,3 +24,5 @@ What's Left
 * TEST TEST TEST the web app
 * User documentation 
 * Class presentation
+* Port Design Document to Github Wiki
+* Port User Document to Github Wiki
