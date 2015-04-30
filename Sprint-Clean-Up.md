@@ -13,7 +13,6 @@ What's Left
   * Instructor view courses
   * Add glyphicons to application.php JavaScript (add/remove rows)
   * Fix navbar collapse
-  * Fix session variables in infopage.php jumbotron
 * Update Readme.md
 * TEST TEST TEST the web app
 * User documentation 
