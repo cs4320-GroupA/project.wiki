@@ -8,8 +8,6 @@ What's Left
 * Preferences
   * Link from instructorViewCourses
 * Notification Process
-  * Update nav.php to badge for notification
-  * Notification view
   * Notification table for applicants
 * Finish up styling
   * Instructor view courses
