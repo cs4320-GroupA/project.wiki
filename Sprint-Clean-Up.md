@@ -6,10 +6,8 @@ What's Left
 ***
 
 * Preferences
-* Notification Process
-  * Notification table for applicants
+* Notifications
 * Finish up styling
-  * Instructor view courses
   * Add glyphicons to application.php JavaScript (add/remove rows)
 * Update Readme.md
 * TEST TEST TEST the web app
