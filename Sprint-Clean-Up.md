@@ -6,7 +6,6 @@ What's Left
 ***
 
 * Preferences
-  * Link from instructorViewCourses
 * Notification Process
   * Notification table for applicants
 * Finish up styling
