@@ -12,7 +12,6 @@ What's Left
 * Finish up styling
   * Instructor view courses
   * Add glyphicons to application.php JavaScript (add/remove rows)
-  * Fix navbar collapse
 * Update Readme.md
 * TEST TEST TEST the web app
 * User documentation 
